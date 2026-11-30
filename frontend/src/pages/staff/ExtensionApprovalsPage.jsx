@@ -13,6 +13,9 @@ export default function ExtensionApprovalsPage() {
   const {
     extensionRequests,
     customers,
+    members,
+    contracts,
+    bookings,
     refreshForUser,
   } = useData();
   const { showToast } = useToast();
