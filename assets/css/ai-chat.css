@@ -1,0 +1,92 @@
+/* Nút mở chatbot */
+.ai-chat-button {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background: #111827;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+    z-index: 9999;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* Khung chatbot */
+.ai-chat-box {
+    display: none;
+    position: fixed;
+    right: 25px;
+    bottom: 100px;
+    width: 350px;
+    height: 480px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    overflow: hidden;
+}
+
+/* Phần tiêu đề */
+.ai-chat-header {
+    background: #111827;
+    color: white;
+    padding: 16px;
+    font-weight: bold;
+}
+
+/* Nội dung tin nhắn */
+.ai-chat-messages {
+    height: 350px;
+    padding: 15px;
+    overflow-y: auto;
+    background: #f8fafc;
+}
+
+/* Tin nhắn */
+.ai-message {
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    max-width: 85%;
+    font-size: 14px;
+}
+
+.ai-message.bot {
+    background: #e5e7eb;
+    color: #111827;
+}
+
+.ai-message.user {
+    background: #111827;
+    color: white;
+    margin-left: auto;
+}
+
+/* Ô nhập tin nhắn */
+.ai-chat-input {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+}
+
+.ai-chat-input input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+.ai-chat-input button {
+    margin-left: 8px;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #111827;
+    color: white;
+    cursor: pointer;
+}

@@ -32,7 +32,7 @@
 
         <label class="field">
           <span>Số định danh (CCCD) <em>*</em></span>
-          <input type="text" name="SoDinhDanh" value="<?= e($old['SoDinhDanh'] ?? '') ?>" placeholder="9-12 chữ số" required>
+          <input type="text" name="SoDinhDanh" maxlength="12" minlength="12" pattern="[0-9]{12}" inputmode="numeric" placeholder="Nhập CCCD gồm 12 chữ số" required>
         </label>
 
         <label class="field">
